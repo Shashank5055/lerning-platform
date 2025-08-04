@@ -1,0 +1,146 @@
+.pricing-section {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+.pricing-section h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  color: #7f8c8d;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem 2rem;
+  flex: 1 1 280px;
+  max-width: 320px;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card.popular {
+  border: 3px solid #2980b9;
+  box-shadow: 0 16px 40px rgba(41, 128, 185, 0.4);
+  transform: scale(1.05);
+  z-index: 2;
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  background: #2980b9;
+  color: white;
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pricing-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.price {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2980b9;
+  margin-bottom: 1rem;
+}
+
+.plan-description {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+  min-height: 3rem;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.feature-item {
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.btn-select {
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem 1.6rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  margin-top: auto;
+}
+
+.btn-select:hover {
+  background-color: #1c5980;
+}
+
+/* FAQ Section */
+.faq-section {
+  margin-top: 4rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+.faq-section h3 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #34495e;
+}
+
+details {
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+summary {
+  font-weight: 600;
+  color: #2980b9;
+}
+
+summary:hover {
+  color: #1c5980;
+}
+
+details p {
+  margin-top: 0.5rem;
+  color: #555;
+  line-height: 1.4;
+}

@@ -1,0 +1,97 @@
+@import "./App.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: global resets or extra styles */
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+/* Global Styles */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb; /* light gray bg */
+  color: #1f2937; /* slate-800 */
+}
+
+/* Navbar */
+header {
+  @apply bg-white shadow fixed top-0 left-0 w-full z-50;
+}
+
+header nav a {
+  @apply text-gray-700 font-medium hover:text-blue-600 transition-colors;
+}
+
+/* Main Container */
+.main-container {
+  @apply pt-24 px-6 md:px-12 max-w-7xl mx-auto;
+  min-height: calc(100vh - 120px); /* full screen minus header/footer */
+}
+
+/* Hero Section */
+.hero {
+  @apply text-center py-20 bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-lg shadow-lg;
+}
+
+.hero h2 {
+  @apply text-4xl font-bold mb-4;
+}
+
+.hero p {
+  @apply text-lg mb-6;
+}
+
+.hero .btn {
+  @apply bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-100 transition;
+}
+
+/* Course Grid */
+.courses .course-card {
+  @apply bg-white p-6 rounded-lg shadow hover:shadow-xl transition duration-300;
+}
+
+/* Course Detail */
+.course-detail .video-wrapper {
+  @apply w-full rounded-lg overflow-hidden shadow mb-6;
+}
+
+/* Progress Bar */
+.progress-bar {
+  @apply w-full h-3 bg-gray-200 rounded-full mt-3;
+}
+.progress-bar-fill {
+  @apply h-3 bg-blue-600 rounded-full;
+}
+
+/* Pricing */
+.pricing .pricing-cards {
+  @apply grid gap-8 md:grid-cols-3;
+}
+.pricing-card {
+  @apply bg-white p-6 rounded-lg shadow text-center hover:shadow-lg transition;
+}
+.pricing-card .price {
+  @apply text-xl font-bold mt-4 text-blue-600;
+}
+
+/* Feedback */
+.feedback form textarea {
+  @apply w-full border rounded-lg p-4 resize-none focus:ring-2 focus:ring-blue-600;
+}
+
+/* Footer */
+.footer {
+  @apply bg-gray-800 text-gray-200 text-center py-6 mt-12;
+}
